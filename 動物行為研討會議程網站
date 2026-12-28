@@ -1,0 +1,1941 @@
+[
+  {
+    "id": "1-09:05-09:25-SEB102-國家公園署-119",
+    "day": 1,
+    "time": "09:05-09:25",
+    "room": "SEB102",
+    "track": "國家公園署專場",
+    "code": "國家公園署",
+    "author": "陳奕全 技士",
+    "title": "陽明山國家公園蝙蝠棲所與群聚情形調查",
+    "themes": [
+      "保育與管理",
+      "動物行為"
+    ],
+    "source": "國家公園署專場詳細時程"
+  },
+  {
+    "id": "2-09:10-09:30-SEB101-林保署-108",
+    "day": 1,
+    "time": "09:10-09:30",
+    "room": "SEB101",
+    "track": "林保署專場",
+    "code": "林保署",
+    "author": "郭彥仁 資深研究員",
+    "title": "從部落到遊憩區：雪山山脈臺灣黑熊分區經營管理策略",
+    "themes": [
+      "保育與管理"
+    ],
+    "source": "林保署專場詳細時程"
+  },
+  {
+    "id": "2-09:30-09:50-SEB101-林保署-109",
+    "day": 1,
+    "time": "09:30-09:50",
+    "room": "SEB101",
+    "track": "林保署專場",
+    "code": "林保署",
+    "author": "蔡幸蒨 資深研究員",
+    "title": "花東淺山臺灣黑熊的出現頻度、族群密度與人熊衝突樣態",
+    "themes": [
+      "保育與管理",
+      "生態與棲地"
+    ],
+    "source": "林保署專場詳細時程"
+  },
+  {
+    "id": "1-09:30-09:50-SEB102-國家公園署-120",
+    "day": 1,
+    "time": "09:30-09:50",
+    "room": "SEB102",
+    "track": "國家公園署專場",
+    "code": "國家公園署",
+    "author": "屏東科技大學 洪孝宇助理教授",
+    "title": "氣候變遷下七家灣溪鳥類的變化與適應",
+    "themes": [
+      "保育與管理",
+      "動物行為"
+    ],
+    "source": "國家公園署專場詳細時程"
+  },
+  {
+    "id": "2-09:50-10:20-SEB101-林保署-110",
+    "day": 1,
+    "time": "09:50-10:20",
+    "room": "SEB101",
+    "track": "林保署專場",
+    "code": "林保署",
+    "author": "姜博仁 總經理/CEO",
+    "title": "既期待又怕受傷害：臺灣黑熊的救援、侵擾與族群恢復後的人熊共處保育 挑戰",
+    "themes": [
+      "保育與管理"
+    ],
+    "source": "林保署專場詳細時程"
+  },
+  {
+    "id": "1-09:55-10:15-SEB102-國家公園署-121",
+    "day": 1,
+    "time": "09:55-10:15",
+    "room": "SEB102",
+    "track": "國家公園署專場",
+    "code": "國家公園署",
+    "author": "台灣野生動物學會 梁又仁",
+    "title": "與動物和諧共存：墾丁國家公園減少人－梅花鹿衝突所做的努力與展望",
+    "themes": [
+      "保育與管理"
+    ],
+    "source": "國家公園署專場詳細時程"
+  },
+  {
+    "id": "1-10:20-10:40-SEB102-國家公園署-122",
+    "day": 1,
+    "time": "10:20-10:40",
+    "room": "SEB102",
+    "track": "國家公園署專場",
+    "code": "國家公園署",
+    "author": "張心怡 技士",
+    "title": "與猴同行的空間實踐-以室內用餐空間因應遊憩區人猴衝突",
+    "themes": [
+      "保育與管理"
+    ],
+    "source": "國家公園署專場詳細時程"
+  },
+  {
+    "id": "1-10:45-11:05-SEB102-國家公園署-123",
+    "day": 1,
+    "time": "10:45-11:05",
+    "room": "SEB102",
+    "track": "國家公園署專場",
+    "code": "國家公園署",
+    "author": "吳儷嬅",
+    "title": "從生態旅遊到社區保育：墾丁的永續治理實踐",
+    "themes": [
+      "保育與管理"
+    ],
+    "source": "國家公園署專場詳細時程"
+  },
+  {
+    "id": "2-11:00-11:40-SEB101-林保署-111",
+    "day": 1,
+    "time": "11:00-11:40",
+    "room": "SEB101",
+    "track": "林保署專場",
+    "code": "林保署",
+    "author": "林育秀 副研究員",
+    "title": "淺山地景中的石虎：移動行為、道路風險與保育挑戰",
+    "themes": [
+      "保育與管理",
+      "生態與棲地"
+    ],
+    "source": "林保署專場詳細時程"
+  },
+  {
+    "id": "1-11:10-11:30-SEB102-國家公園署-124",
+    "day": 1,
+    "time": "11:10-11:30",
+    "room": "SEB102",
+    "track": "國家公園署專場",
+    "code": "國家公園署",
+    "author": "蔡宜蓁",
+    "title": "台江生態友善棲地夥伴關係推動成果",
+    "themes": [
+      "保育與管理"
+    ],
+    "source": "國家公園署專場詳細時程"
+  },
+  {
+    "id": "1-13:00-13:15-SEB104-O_PC_1_C_劉秀晶",
+    "day": 1,
+    "time": "13:00-13:15",
+    "room": "SEB104",
+    "track": "族群與群聚 (PC)",
+    "code": "O_PC_1_C_劉秀晶",
+    "author": "劉秀晶",
+    "title": "Beyond invader presence: Rethinking the consequences of earthworm–plant co- invasions through soil legacy effects",
+    "themes": [
+      "其他研究"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-13:00-13:15-SEB105-O_CB_1_C_Jen-",
+    "day": 1,
+    "time": "13:00-13:15",
+    "room": "SEB105",
+    "track": "保育生物 (CB)",
+    "code": "O_CB_1_C_Jen-",
+    "author": "Jen-",
+    "title": "Jen_Tung Different stages of the pathogenicity and mortality of Kurixalus eiffingeri eggs with antagonistic microbes isolated from parents",
+    "themes": [
+      "其他研究"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-13:00-13:15-SEB106-O_AB_1_C_李家儀",
+    "day": 1,
+    "time": "13:00-13:15",
+    "room": "SEB106",
+    "track": "動物行為 (AB)",
+    "code": "O_AB_1_C_李家儀",
+    "author": "李家儀",
+    "title": "Affective pain experience induces conditioned place aversion/ preference in the cuttlefish Acanthosepion pharaonis",
+    "themes": [
+      "其他研究"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-13:00-13:15-SEB202-O_SP_1_C_葉至宸",
+    "day": 1,
+    "time": "13:00-13:15",
+    "room": "SEB202",
+    "track": "系統分類 (SP)",
+    "code": "O_SP_1_C_葉至宸",
+    "author": "葉至宸",
+    "title": "鳥類腳部羽毛的適 應演化",
+    "themes": [
+      "演化與分類"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-13:00-13:15-SEB208-O_CE_1_C_陳采竺",
+    "day": 1,
+    "time": "13:00-13:15",
+    "room": "SEB208",
+    "track": "氣候變遷 (CE)",
+    "code": "O_CE_1_C_陳采竺",
+    "author": "陳采竺",
+    "title": "氣候智慧型保育規 劃的空間評估：整 合臺灣的氣候類比 與氣候連結度",
+    "themes": [
+      "保育與管理",
+      "氣候變遷"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-13:05-13:25-SEB102-國家公園署-112",
+    "day": 1,
+    "time": "13:05-13:25",
+    "room": "SEB102",
+    "track": "國家公園署專場",
+    "code": "國家公園署",
+    "author": "中興大學 張凱 博士候選人",
+    "title": "澎湖南方四島及東沙環礁國家公園棘皮動物相之回顧及更新",
+    "themes": [
+      "保育與管理"
+    ],
+    "source": "國家公園署專場詳細時程"
+  },
+  {
+    "id": "2-13:10-13:40-SEB101-林保署-104",
+    "day": 1,
+    "time": "13:10-13:40",
+    "room": "SEB101",
+    "track": "林保署專場",
+    "code": "林保署",
+    "author": "蔡添順 教授",
+    "title": "臺東向陽地區山椒魚的生態研究與保育",
+    "themes": [
+      "保育與管理",
+      "生態與棲地"
+    ],
+    "source": "林保署專場詳細時程"
+  },
+  {
+    "id": "1-13:15-13:30-SEB104-O_PC_2_C_陳景皓",
+    "day": 1,
+    "time": "13:15-13:30",
+    "room": "SEB104",
+    "track": "族群與群聚 (PC)",
+    "code": "O_PC_2_C_陳景皓",
+    "author": "陳景皓",
+    "title": "Habitat Use and Roosting Behavior of Invasive Mynas in Tainan City",
+    "themes": [
+      "人為環境與干擾",
+      "動物行為",
+      "生態與棲地"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-13:15-13:30-SEB105-O_CB_2_C_邱若熏",
+    "day": 1,
+    "time": "13:15-13:30",
+    "room": "SEB105",
+    "track": "保育生物 (CB)",
+    "code": "O_CB_2_C_邱若熏",
+    "author": "邱若熏",
+    "title": "Organic farming at the entrance of migratory birds: could they attract and support more birds?",
+    "themes": [
+      "其他研究"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-13:15-13:30-SEB106-O_AB_2_C_Yu-Chen",
+    "day": 1,
+    "time": "13:15-13:30",
+    "room": "SEB106",
+    "track": "動物行為 (AB)",
+    "code": "O_AB_2_C_Yu-Chen",
+    "author": "Yu-Chen",
+    "title": "Huang Behavioral variation in Taiwan Barbets (Psilopogon nuchalis) across different levels of urbanization",
+    "themes": [
+      "人為環境與干擾",
+      "動物行為"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-13:15-13:30-SEB202-O_SP_2_C_Chen_Yu",
+    "day": 1,
+    "time": "13:15-13:30",
+    "room": "SEB202",
+    "track": "系統分類 (SP)",
+    "code": "O_SP_2_C_Chen_Yu",
+    "author": "Chen Yu",
+    "title": "_Liu 疣胸琉璃蟻原生與 入侵譜系的群落結 構差異：臺灣全島 性的超級蟻群現象",
+    "themes": [
+      "人為環境與干擾"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-13:15-13:30-SEB208-O_CE_2_C_王茲誼",
+    "day": 1,
+    "time": "13:15-13:30",
+    "room": "SEB208",
+    "track": "氣候變遷 (CE)",
+    "code": "O_CE_2_C_王茲誼",
+    "author": "王茲誼",
+    "title": "暖化如何改變掠食 策略及獵物活動力 在捕食者與獵物互 動中的影響",
+    "themes": [
+      "動物行為",
+      "氣候變遷"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-13:30-13:50-SEB102-國家公園署-113",
+    "day": 1,
+    "time": "13:30-13:50",
+    "room": "SEB102",
+    "track": "國家公園署專場",
+    "code": "國家公園署",
+    "author": "郭暐媺 技士",
+    "title": "台江繽紛樂：沿海大型無脊椎動物調查成果",
+    "themes": [
+      "保育與管理"
+    ],
+    "source": "國家公園署專場詳細時程"
+  },
+  {
+    "id": "1-13:30-13:45-SEB104-O_PC_3_C_許棠禎",
+    "day": 1,
+    "time": "13:30-13:45",
+    "room": "SEB104",
+    "track": "族群與群聚 (PC)",
+    "code": "O_PC_3_C_許棠禎",
+    "author": "許棠禎",
+    "title": "大安森林公園鳥類群 聚組成之時空變化",
+    "themes": [
+      "其他研究"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-13:30-13:45-SEB105-O_CB_3_C_翁仕賢",
+    "day": 1,
+    "time": "13:30-13:45",
+    "room": "SEB105",
+    "track": "保育生物 (CB)",
+    "code": "O_CB_3_C_翁仕賢",
+    "author": "翁仕賢",
+    "title": "從看見到聽見：複 合式調查追蹤近岸 鯨豚蹤跡",
+    "themes": [
+      "其他研究"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-13:30-13:45-SEB106-O_AB_3_C_Cheung",
+    "day": 1,
+    "time": "13:30-13:45",
+    "room": "SEB106",
+    "track": "動物行為 (AB)",
+    "code": "O_AB_3_C_Cheung",
+    "author": "Cheung",
+    "title": "Kei Ling 海豚也轉職：一樣 的暑假，不一樣的 展演模式—綜合行 為與生理指標，評 估臺灣展演轉型前 後之海豚健康狀況",
+    "themes": [
+      "生理與生態生理"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-13:30-13:45-SEB202-O_SP_3_C_胡芳碩",
+    "day": 1,
+    "time": "13:30-13:45",
+    "room": "SEB202",
+    "track": "系統分類 (SP)",
+    "code": "O_SP_3_C_胡芳碩",
+    "author": "胡芳碩",
+    "title": "Phylogenomics illuminates a revision of the Ocypus-group rove beetles (Coleoptera: Staphylinidae)",
+    "themes": [
+      "演化與分類"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-13:30-13:45-SEB208-O_CE_3_C_許正德",
+    "day": 1,
+    "time": "13:30-13:45",
+    "room": "SEB208",
+    "track": "氣候變遷 (CE)",
+    "code": "O_CE_3_C_許正德",
+    "author": "許正德",
+    "title": "整合多源資料建構 臺灣植物物候網",
+    "themes": [
+      "氣候變遷"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-13:40-14:10-SEB101-林保署-105",
+    "day": 1,
+    "time": "13:40-14:10",
+    "room": "SEB101",
+    "track": "林保署專場",
+    "code": "林保署",
+    "author": "孫敬閔 助理教授",
+    "title": "臺灣西南部泥岩惡地中華穿山甲空間生態學初探",
+    "themes": [
+      "保育與管理",
+      "生態與棲地"
+    ],
+    "source": "林保署專場詳細時程"
+  },
+  {
+    "id": "1-13:45-14:00-SEB104-O_PC_4_C_陳姵蓁",
+    "day": 1,
+    "time": "13:45-14:00",
+    "room": "SEB104",
+    "track": "族群與群聚 (PC)",
+    "code": "O_PC_4_C_陳姵蓁",
+    "author": "陳姵蓁",
+    "title": "中華穿山甲掘穴土 堆降低可萌發土壤 種子庫密度",
+    "themes": [
+      "其他研究"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-13:45-14:00-SEB105-O_CB_4_C_許庭誌",
+    "day": 1,
+    "time": "13:45-14:00",
+    "room": "SEB105",
+    "track": "保育生物 (CB)",
+    "code": "O_CB_4_C_許庭誌",
+    "author": "許庭誌",
+    "title": "臺灣中華穿山甲 (Manis pentadactyla) 調查方法比較",
+    "themes": [
+      "其他研究"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-13:45-14:00-SEB106-O_AB_4_C_Chung-",
+    "day": 1,
+    "time": "13:45-14:00",
+    "room": "SEB106",
+    "track": "動物行為 (AB)",
+    "code": "O_AB_4_C_Chung-",
+    "author": "Chung-",
+    "title": "Hsin Huang 有限元素分析顯示 鬼豔鍬形蟲不同雄 性大顎形態的力學 特化",
+    "themes": [
+      "其他研究"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-13:45-14:00-SEB202-O_SP_4_C_羅時玟",
+    "day": 1,
+    "time": "13:45-14:00",
+    "room": "SEB202",
+    "track": "系統分類 (SP)",
+    "code": "O_SP_4_C_羅時玟",
+    "author": "羅時玟",
+    "title": "Phylogeographic patterns and landscape- associated genetic differentiation in the endangered Hynobius fucus",
+    "themes": [
+      "演化與分類"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-13:45-14:00-SEB208-O_CE_4_C_郭淑娟",
+    "day": 1,
+    "time": "13:45-14:00",
+    "room": "SEB208",
+    "track": "氣候變遷 (CE)",
+    "code": "O_CE_4_C_郭淑娟",
+    "author": "郭淑娟",
+    "title": "臺灣農民採行生態 友善農法之動機形 塑脈絡",
+    "themes": [
+      "其他研究"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-13:55-14:15-SEB102-國家公園署-114",
+    "day": 1,
+    "time": "13:55-14:15",
+    "room": "SEB102",
+    "track": "國家公園署專場",
+    "code": "國家公園署",
+    "author": "諾貝爾國際生技公司 李冠徵",
+    "title": "珊瑚礁魚類的生殖行為觀察：以雀鯛科為例",
+    "themes": [
+      "保育與管理",
+      "動物行為"
+    ],
+    "source": "國家公園署專場詳細時程"
+  },
+  {
+    "id": "1-14:00-14:15-SEB104-O_PC_5_C_鄭佳馨",
+    "day": 1,
+    "time": "14:00-14:15",
+    "room": "SEB104",
+    "track": "族群與群聚 (PC)",
+    "code": "O_PC_5_C_鄭佳馨",
+    "author": "鄭佳馨",
+    "title": "以自動錄音機估算 臺灣大赤鼯鼠及白 面鼯鼠的相對族群 量",
+    "themes": [
+      "生態與棲地"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-14:00-14:15-SEB105-O_CB_5_C_黃菀謙",
+    "day": 1,
+    "time": "14:00-14:15",
+    "room": "SEB105",
+    "track": "保育生物 (CB)",
+    "code": "O_CB_5_C_黃菀謙",
+    "author": "黃菀謙",
+    "title": "隱形的威脅：臺灣 野生石虎 （Prionailurus bengalensis）特定病 原之分子檢測",
+    "themes": [
+      "其他研究"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-14:00-14:15-SEB106-O_AB_5_C_Ke-",
+    "day": 1,
+    "time": "14:00-14:15",
+    "room": "SEB106",
+    "track": "動物行為 (AB)",
+    "code": "O_AB_5_C_Ke-",
+    "author": "Ke-",
+    "title": "Sheng Chang Leaf traits (red young vs. green mature leaves) and feeding experience jointly shape herbivore feeding preferences",
+    "themes": [
+      "動物行為"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-14:00-14:15-SEB202-O_SP_5_C_楊承羲",
+    "day": 1,
+    "time": "14:00-14:15",
+    "room": "SEB202",
+    "track": "系統分類 (SP)",
+    "code": "O_SP_5_C_楊承羲",
+    "author": "楊承羲",
+    "title": "Population Genetic Structure and Evolutionary Relationships of Coptotermes formosanus in Taiwan",
+    "themes": [
+      "演化與分類"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-14:00-14:15-SEB208-O_CE_5_李坤璋",
+    "day": 1,
+    "time": "14:00-14:15",
+    "room": "SEB208",
+    "track": "氣候變遷 (CE)",
+    "code": "O_CE_5_李坤璋",
+    "author": "李坤璋",
+    "title": "從知識到行動：長 期社會生態研究在 島嶼永續治理中的 角色",
+    "themes": [
+      "動物行為"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-14:10-14:40-SEB101-林保署-106",
+    "day": 1,
+    "time": "14:10-14:40",
+    "room": "SEB101",
+    "track": "林保署專場",
+    "code": "林保署",
+    "author": "蔡若詩 副教授",
+    "title": "動態河川地景中的草鴞：臺南地區的生態研究與保育挑戰",
+    "themes": [
+      "保育與管理",
+      "生態與棲地"
+    ],
+    "source": "林保署專場詳細時程"
+  },
+  {
+    "id": "1-14:15-14:30-SEB104-O_PC_6_C_文昱翰",
+    "day": 1,
+    "time": "14:15-14:30",
+    "room": "SEB104",
+    "track": "族群與群聚 (PC)",
+    "code": "O_PC_6_C_文昱翰",
+    "author": "文昱翰",
+    "title": "高美濕地木棧道對 周圍底質特性及植 物組成的影響",
+    "themes": [
+      "其他研究"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-14:15-14:30-SEB105-O_CB_6_陳柏凱",
+    "day": 1,
+    "time": "14:15-14:30",
+    "room": "SEB105",
+    "track": "保育生物 (CB)",
+    "code": "O_CB_6_陳柏凱",
+    "author": "陳柏凱",
+    "title": "嘉南農田溝渠動物 逃脫道的野生動物 利用案例",
+    "themes": [
+      "人為環境與干擾"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-14:15-14:30-SEB106-O_AB_6_C_Leocris",
+    "day": 1,
+    "time": "14:15-14:30",
+    "room": "SEB106",
+    "track": "動物行為 (AB)",
+    "code": "O_AB_6_C_Leocris",
+    "author": "Leocris",
+    "title": "S. Batucan Jr. Robotic damselfly- mimics reveal a role for wing pruinescence in territorial concession in Psolodesmus mandarinus",
+    "themes": [
+      "動物行為"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-14:15-14:30-SEB202-O_SP_6_C_涂靖智",
+    "day": 1,
+    "time": "14:15-14:30",
+    "room": "SEB202",
+    "track": "系統分類 (SP)",
+    "code": "O_SP_6_C_涂靖智",
+    "author": "涂靖智",
+    "title": "臺灣瓷螺的族群多 樣性及親緣關係研 究",
+    "themes": [
+      "演化與分類",
+      "生態與棲地"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-14:15-14:30-SEB208-O_CE_6_賴俊源",
+    "day": 1,
+    "time": "14:15-14:30",
+    "room": "SEB208",
+    "track": "氣候變遷 (CE)",
+    "code": "O_CE_6_賴俊源",
+    "author": "賴俊源",
+    "title": "台灣五種紅樹林物 種碳匯能力評估",
+    "themes": [
+      "氣候變遷"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-14:20-14:40-SEB102-國家公園署-115",
+    "day": 1,
+    "time": "14:20-14:40",
+    "room": "SEB102",
+    "track": "國家公園署專場",
+    "code": "國家公園署",
+    "author": "陳淑靈",
+    "title": "攜手守護珍稀原生淡水魚-金門攀鱸復育與棲地保育行動",
+    "themes": [
+      "保育與管理"
+    ],
+    "source": "國家公園署專場詳細時程"
+  },
+  {
+    "id": "1-14:30-14:45-SEB104-O_PC_7_C_車岦容",
+    "day": 1,
+    "time": "14:30-14:45",
+    "room": "SEB104",
+    "track": "族群與群聚 (PC)",
+    "code": "O_PC_7_C_車岦容",
+    "author": "車岦容",
+    "title": "高美濕地蟹類調查 之方法學偏差與互 補性：環境DNA （environmental DNA）與野外實務 之整合評估",
+    "themes": [
+      "其他研究"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-14:30-14:45-SEB105-O_CB_7_詹仕凡",
+    "day": 1,
+    "time": "14:30-14:45",
+    "room": "SEB105",
+    "track": "保育生物 (CB)",
+    "code": "O_CB_7_詹仕凡",
+    "author": "詹仕凡",
+    "title": "餵飽了狗，野生動 物有變安全嗎？ 用族群模型看餵食 如何影響遊蕩犬絕 育成效與野生動物 存續",
+    "themes": [
+      "生態與棲地"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-14:30-14:45-SEB106-O_AB_7_C_呂宛庭",
+    "day": 1,
+    "time": "14:30-14:45",
+    "room": "SEB106",
+    "track": "動物行為 (AB)",
+    "code": "O_AB_7_C_呂宛庭",
+    "author": "呂宛庭",
+    "title": "大膽程度是否與壁 虎入侵擴張有關？ 疣尾蝎虎與無疣蝎 虎之行為比較",
+    "themes": [
+      "人為環境與干擾",
+      "動物行為"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-14:30-14:45-SEB202-O_SP_7_C_沈雍翔",
+    "day": 1,
+    "time": "14:30-14:45",
+    "room": "SEB202",
+    "track": "系統分類 (SP)",
+    "code": "O_SP_7_C_沈雍翔",
+    "author": "沈雍翔",
+    "title": "臺灣產鱗趾虎屬 （Lepidodactylus） 之遺傳多樣性與整 合分類學研究",
+    "themes": [
+      "演化與分類",
+      "生態與棲地"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-14:30-14:45-SEB208-O_CE_7_馬維駿",
+    "day": 1,
+    "time": "14:30-14:45",
+    "room": "SEB208",
+    "track": "氣候變遷 (CE)",
+    "code": "O_CE_7_馬維駿",
+    "author": "馬維駿",
+    "title": "高自由度生態調查 紀錄工具 「MyEcoNotes」之 開發與田野實踐",
+    "themes": [
+      "其他研究"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-14:40-15:10-SEB101-林保署-107",
+    "day": 1,
+    "time": "14:40-15:10",
+    "room": "SEB101",
+    "track": "林保署專場",
+    "code": "林保署",
+    "author": "王經文 助理教授",
+    "title": "臺灣生態專業人員認證制度的建立：市場現況與調查及檢核人員培訓架構",
+    "themes": [
+      "保育與管理",
+      "生態與棲地"
+    ],
+    "source": "林保署專場詳細時程"
+  },
+  {
+    "id": "1-14:45-15:05-SEB102-國家公園署-116",
+    "day": 1,
+    "time": "14:45-15:05",
+    "room": "SEB102",
+    "track": "國家公園署專場",
+    "code": "國家公園署",
+    "author": "屏東科技大學 王志強 教授",
+    "title": "113-115 年度玉山國家公園郡大溪流域地區野生動植物資源調查計畫",
+    "themes": [
+      "保育與管理"
+    ],
+    "source": "國家公園署專場詳細時程"
+  },
+  {
+    "id": "1-14:45-15:00-SEB104-O_PC_8_C_許耀洋",
+    "day": 1,
+    "time": "14:45-15:00",
+    "room": "SEB104",
+    "track": "族群與群聚 (PC)",
+    "code": "O_PC_8_C_許耀洋",
+    "author": "許耀洋",
+    "title": "廢棄魚塭轉型複合 式養殖初期：大型 底棲動物群聚的消 長與重組",
+    "themes": [
+      "生態與棲地"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-14:45-15:00-SEB105-O_CB_8_吳佩芬",
+    "day": 1,
+    "time": "14:45-15:00",
+    "room": "SEB105",
+    "track": "保育生物 (CB)",
+    "code": "O_CB_8_吳佩芬",
+    "author": "吳佩芬",
+    "title": "農田環境的領角鴞 繁殖期活動範圍和 獵物組成",
+    "themes": [
+      "人為環境與干擾",
+      "動物行為",
+      "生態與棲地"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-14:45-15:00-SEB106-O_AB_8_C_蔡杰廷",
+    "day": 1,
+    "time": "14:45-15:00",
+    "room": "SEB106",
+    "track": "動物行為 (AB)",
+    "code": "O_AB_8_C_蔡杰廷",
+    "author": "蔡杰廷",
+    "title": "名和異跳螳 （Amantis nawai (Mantodea: Gonypetidae)）雄性 翅膀發育與生殖間 的權衡",
+    "themes": [
+      "其他研究"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-14:45-15:00-SEB202-O_SP_8_Bo-Cheng",
+    "day": 1,
+    "time": "14:45-15:00",
+    "room": "SEB202",
+    "track": "系統分類 (SP)",
+    "code": "O_SP_8_Bo-Cheng",
+    "author": "Bo-Cheng",
+    "title": "Wang Haplotype-resolved genome reveals the hybrid-triploidy of obligate parthenogenesis in a stick insect",
+    "themes": [
+      "演化與分類"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-14:45-15:00-SEB208-O_CE_8_官佳岫",
+    "day": 1,
+    "time": "14:45-15:00",
+    "room": "SEB208",
+    "track": "氣候變遷 (CE)",
+    "code": "O_CE_8_官佳岫",
+    "author": "官佳岫",
+    "title": "臺東市校園鳥類之 季節性活動與棲地 利用： 以國立臺東大學的 eBird 公民科學觀察 紀錄為例",
+    "themes": [
+      "動物行為",
+      "生態與棲地"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-15:00-15:15-SEB104-O_PC_9_C_温子萱",
+    "day": 1,
+    "time": "15:00-15:15",
+    "room": "SEB104",
+    "track": "族群與群聚 (PC)",
+    "code": "O_PC_9_C_温子萱",
+    "author": "温子萱",
+    "title": "應用機器學習預測 臺灣高山溪流附生 藻類葉綠素a濃度 變化-以武陵地區長 期生態調查為例",
+    "themes": [
+      "其他研究"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-15:00-15:15-SEB105-O_CB_9_吳亦軒",
+    "day": 1,
+    "time": "15:00-15:15",
+    "room": "SEB105",
+    "track": "保育生物 (CB)",
+    "code": "O_CB_9_吳亦軒",
+    "author": "吳亦軒",
+    "title": "以交通事故開放資 料探討人與動物的 道路衝突： 臺東縣2018–2025 年的時空分布",
+    "themes": [
+      "人為環境與干擾",
+      "保育與管理",
+      "生態與棲地"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-15:00-15:15-SEB106-O_AB_9_C_陳弘鎮",
+    "day": 1,
+    "time": "15:00-15:15",
+    "room": "SEB106",
+    "track": "動物行為 (AB)",
+    "code": "O_AB_9_C_陳弘鎮",
+    "author": "陳弘鎮",
+    "title": "疣胸琉璃蟻於薜荔 榕果上之分布與行 為",
+    "themes": [
+      "生態與棲地"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-15:00-15:15-SEB202-O_SP_9_Chi-Yun",
+    "day": 1,
+    "time": "15:00-15:15",
+    "room": "SEB202",
+    "track": "系統分類 (SP)",
+    "code": "O_SP_9_Chi-Yun",
+    "author": "Chi-Yun",
+    "title": "Kuo The evolution of sexual dimorphism in Müllerian mimicry",
+    "themes": [
+      "演化與分類"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-15:00-15:15-SEB208-O_CE_9_林巧雯",
+    "day": 1,
+    "time": "15:00-15:15",
+    "room": "SEB208",
+    "track": "氣候變遷 (CE)",
+    "code": "O_CE_9_林巧雯",
+    "author": "林巧雯",
+    "title": "廢棄魚塭復育紅樹 林之初期碳吸存速 率評估：以台江國 家公園為例",
+    "themes": [
+      "保育與管理"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-15:10-15:30-SEB102-國家公園署-117",
+    "day": 1,
+    "time": "15:10-15:30",
+    "room": "SEB102",
+    "track": "國家公園署專場",
+    "code": "國家公園署",
+    "author": "中山大學 鄭瓊珍 研究助理",
+    "title": "壽山國家自然公園兩棲爬行動物資源調查監測暨外來入侵種移除",
+    "themes": [
+      "保育與管理"
+    ],
+    "source": "國家公園署專場詳細時程"
+  },
+  {
+    "id": "1-15:15-15:30-SEB104-O_PC_10_黃適群",
+    "day": 1,
+    "time": "15:15-15:30",
+    "room": "SEB104",
+    "track": "族群與群聚 (PC)",
+    "code": "O_PC_10_黃適群",
+    "author": "黃適群",
+    "title": "廢棄魚塭棲地改造 後魚類資源之初期 變化",
+    "themes": [
+      "生態與棲地"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-15:15-15:30-SEB105-O_CB_10_詹芳澤",
+    "day": 1,
+    "time": "15:15-15:30",
+    "room": "SEB105",
+    "track": "保育生物 (CB)",
+    "code": "O_CB_10_詹芳澤",
+    "author": "詹芳澤",
+    "title": "「逾期七價肉毒桿 菌抗毒素血清」對 黑面琵鷺肉毒桿菌 中毒救傷成效評估",
+    "themes": [
+      "保育與管理"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-15:15-15:30-SEB106-O_AB_10_C_方宇騫",
+    "day": 1,
+    "time": "15:15-15:30",
+    "room": "SEB106",
+    "track": "動物行為 (AB)",
+    "code": "O_AB_10_C_方宇騫",
+    "author": "方宇騫",
+    "title": "島嶼蜥蜴有不同行 為嗎？探討翠斑草 蜥的行為、個性與 跨性狀關聯",
+    "themes": [
+      "動物行為"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-15:15-15:30-SEB202-O_SP_10_Thore",
+    "day": 1,
+    "time": "15:15-15:30",
+    "room": "SEB202",
+    "track": "系統分類 (SP)",
+    "code": "O_SP_10_Thore",
+    "author": "Thore",
+    "title": "Koppetsch Unravelling Hybridization in the Context of Diversification: Genomic Approaches and Insights from Gecko Radiations",
+    "themes": [
+      "演化與分類"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-15:15-15:30-SEB208-O_CE_10_呂立中",
+    "day": 1,
+    "time": "15:15-15:30",
+    "room": "SEB208",
+    "track": "氣候變遷 (CE)",
+    "code": "O_CE_10_呂立中",
+    "author": "呂立中",
+    "title": "從物種類群與資料 來源類型探討臺灣 生物多樣性資料空 缺填補情形",
+    "themes": [
+      "生態與棲地"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "1-15:35-15:55-SEB102-國家公園署-118",
+    "day": 1,
+    "time": "15:35-15:55",
+    "room": "SEB102",
+    "track": "國家公園署專場",
+    "code": "國家公園署",
+    "author": "嘉義大學 梁家源 助理教授",
+    "title": "玉山國家公園鱗翅目昆蟲資源調查",
+    "themes": [
+      "保育與管理"
+    ],
+    "source": "國家公園署專場詳細時程"
+  },
+  {
+    "id": "2-10:00-10:15-SEB104-O_PC_15_余欣怡",
+    "day": 2,
+    "time": "10:00-10:15",
+    "room": "SEB104",
+    "track": "族群與群聚 (PC)",
+    "code": "O_PC_15_余欣怡",
+    "author": "余欣怡",
+    "title": "花蓮海域穿越線調 查與賞鯨目擊資料 之鯨豚分布比較",
+    "themes": [
+      "生態與棲地"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-10:00-10:15-SEB105-O_CB_15_吳世鴻",
+    "day": 2,
+    "time": "10:00-10:15",
+    "room": "SEB105",
+    "track": "保育生物 (CB)",
+    "code": "O_CB_15_吳世鴻",
+    "author": "吳世鴻",
+    "title": "黑琵守護網：黑面琵 鷺肉毒桿菌毒素中 毒預警系統",
+    "themes": [
+      "演化與分類"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-10:00-10:15-SEB106-O_AB_15_Janus",
+    "day": 2,
+    "time": "10:00-10:15",
+    "room": "SEB106",
+    "track": "動物行為 (AB)",
+    "code": "O_AB_15_Janus",
+    "author": "Janus",
+    "title": "Olajuan Boediman Camouflage Strategies of a Two- morph Katydid (Trachyzulpha formosana): Background Matching and Disruptive Coloration",
+    "themes": [
+      "動物行為"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-10:00-10:15-SEB202-O_AB_25_吳承芳",
+    "day": 2,
+    "time": "10:00-10:15",
+    "room": "SEB202",
+    "track": "動物行為 (AB)",
+    "code": "O_AB_25_吳承芳",
+    "author": "吳承芳",
+    "title": "太魯閣度冬灰頭黑 臉鵐的遷徙路徑追 蹤",
+    "themes": [
+      "其他研究"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-10:00-10:15-SEB208-O_PE_5_C_蔡文琦",
+    "day": 2,
+    "time": "10:00-10:15",
+    "room": "SEB208",
+    "track": "生理生態 (PE)",
+    "code": "O_PE_5_C_蔡文琦",
+    "author": "蔡文琦",
+    "title": "利用非侵入性檢測 法評估臺灣獼猴緊 迫程度與病毒多樣 性之關係",
+    "themes": [
+      "其他研究"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-10:15-10:30-SEB104-O_PC_16_Sing-",
+    "day": 2,
+    "time": "10:15-10:30",
+    "room": "SEB104",
+    "track": "族群與群聚 (PC)",
+    "code": "O_PC_16_Sing-",
+    "author": "Sing-",
+    "title": "Pei_Yu Discovering the reef’s hidden residents: Mobile cryptofaunal diversity at Taiping Island",
+    "themes": [
+      "其他研究"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-10:15-10:30-SEB105-O_CB_16_郭正農",
+    "day": 2,
+    "time": "10:15-10:30",
+    "room": "SEB105",
+    "track": "保育生物 (CB)",
+    "code": "O_CB_16_郭正農",
+    "author": "郭正農",
+    "title": "應用多元資料整合 及空間自相關分析 探討臺灣中部地區 柴棺龜的族群分布 狀況與保育建議",
+    "themes": [
+      "保育與管理",
+      "生態與棲地"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-10:15-10:30-SEB106-O_AB_16_Ze-En Lai",
+    "day": 2,
+    "time": "10:15-10:30",
+    "room": "SEB106",
+    "track": "動物行為 (AB)",
+    "code": "O_AB_16_Ze-En Lai",
+    "author": "Ze-En Lai",
+    "title": "Herbivore behavior of the hairy-footed flying squirrel ?",
+    "themes": [
+      "動物行為"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-10:15-10:30-SEB208-O_PE_6_C_黃正豪",
+    "day": 2,
+    "time": "10:15-10:30",
+    "room": "SEB208",
+    "track": "生理生態 (PE)",
+    "code": "O_PE_6_C_黃正豪",
+    "author": "黃正豪",
+    "title": "增進黃體素監測:施 打 GnRH 免疫避孕 疫苗後的臺灣梅花 鹿侵入性血清與非 侵入性糞便檢測方 法之比較",
+    "themes": [
+      "保育與管理"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-11:00-11:15-SEB104-O_PC_17_王巧萍",
+    "day": 2,
+    "time": "11:00-11:15",
+    "room": "SEB104",
+    "track": "族群與群聚 (PC)",
+    "code": "O_PC_17_王巧萍",
+    "author": "王巧萍",
+    "title": "都市林中不同樹種 落葉分解過程之土 壤節肢動物類群動 態",
+    "themes": [
+      "人為環境與干擾"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-11:00-11:15-SEB105-O_CB_17_李承錄",
+    "day": 2,
+    "time": "11:00-11:15",
+    "room": "SEB105",
+    "track": "保育生物 (CB)",
+    "code": "O_CB_17_李承錄",
+    "author": "李承錄",
+    "title": "無魚之島的未來？ 劣化珊瑚礁的魚類 群聚與功能群變化",
+    "themes": [
+      "生態與棲地"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-11:00-11:15-SEB106-O_AB_17_林昇鴻",
+    "day": 2,
+    "time": "11:00-11:15",
+    "room": "SEB106",
+    "track": "動物行為 (AB)",
+    "code": "O_AB_17_林昇鴻",
+    "author": "林昇鴻",
+    "title": "Improving bearing angle estimation of animal vocalizations in complex soundscapes across terrestrial and marine realms",
+    "themes": [
+      "動物行為"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-11:00-11:15-SEB202-O_SP_11_蔡語禾",
+    "day": 2,
+    "time": "11:00-11:15",
+    "room": "SEB202",
+    "track": "系統分類 (SP)",
+    "code": "O_SP_11_蔡語禾",
+    "author": "蔡語禾",
+    "title": "臺灣地區黑鳶 (Milvus migrans)的 親緣地理與族群遺 傳結構",
+    "themes": [
+      "演化與分類",
+      "生態與棲地"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-11:00-11:15-SEB208-O_PE_7_C_蘇楷傑",
+    "day": 2,
+    "time": "11:00-11:15",
+    "room": "SEB208",
+    "track": "生理生態 (PE)",
+    "code": "O_PE_7_C_蘇楷傑",
+    "author": "蘇楷傑",
+    "title": "臺灣三種闊尾海蛇 毒液特徵與毒腺轉 錄體之比較分析",
+    "themes": [
+      "生理與生態生理"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-11:15-11:30-SEB104-O_PC_18_盧勇仁",
+    "day": 2,
+    "time": "11:15-11:30",
+    "room": "SEB104",
+    "track": "族群與群聚 (PC)",
+    "code": "O_PC_18_盧勇仁",
+    "author": "盧勇仁",
+    "title": "竹林廢耕後不同演 替階段之甲蟎群聚 變化",
+    "themes": [
+      "生態與棲地"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-11:15-11:30-SEB105-O_CB_18_黎軒卉",
+    "day": 2,
+    "time": "11:15-11:30",
+    "room": "SEB105",
+    "track": "保育生物 (CB)",
+    "code": "O_CB_18_黎軒卉",
+    "author": "黎軒卉",
+    "title": "臺中地區草鴞之活 動監測與潛在棲地 調查",
+    "themes": [
+      "保育與管理",
+      "生態與棲地"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-11:15-11:30-SEB106-O_AB_18_薛兆芸",
+    "day": 2,
+    "time": "11:15-11:30",
+    "room": "SEB106",
+    "track": "動物行為 (AB)",
+    "code": "O_AB_18_薛兆芸",
+    "author": "薛兆芸",
+    "title": "分子排遺分析技術 應用於臺灣黃喉貂 調查初步成果",
+    "themes": [
+      "其他研究"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-11:15-11:30-SEB202-O_SP_12_詹明澍",
+    "day": 2,
+    "time": "11:15-11:30",
+    "room": "SEB202",
+    "track": "系統分類 (SP)",
+    "code": "O_SP_12_詹明澍",
+    "author": "詹明澍",
+    "title": "聽說斯斯不只一 種？：台灣半掩耳 螽屬(昆蟲綱：直翅 目)之分類及聲學",
+    "themes": [
+      "演化與分類"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-11:15-11:30-SEB208-O_PE_8_You Jh-Yu",
+    "day": 2,
+    "time": "11:15-11:30",
+    "room": "SEB208",
+    "track": "生理生態 (PE)",
+    "code": "O_PE_8_You Jh-Yu",
+    "author": "You Jh-Yu",
+    "title": "Asymmetric elevational and latitudinal variation in heat tolerance: a case study of amphibians",
+    "themes": [
+      "其他研究"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-11:30-11:45-SEB104-O_PC_19_林敬峰",
+    "day": 2,
+    "time": "11:30-11:45",
+    "room": "SEB104",
+    "track": "族群與群聚 (PC)",
+    "code": "O_PC_19_林敬峰",
+    "author": "林敬峰",
+    "title": "臺灣暖溫帶天然林 與人工林甲蟎群集 組成差異⸺⸺以藤 枝地區為例",
+    "themes": [
+      "生態與棲地"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-11:30-11:45-SEB105-O_CB_19_蘇維翎",
+    "day": 2,
+    "time": "11:30-11:45",
+    "room": "SEB105",
+    "track": "保育生物 (CB)",
+    "code": "O_CB_19_蘇維翎",
+    "author": "蘇維翎",
+    "title": "執行生態檢核就是 生態保育嗎？常見 的公共工程生態檢 核錯誤與迷思",
+    "themes": [
+      "人為環境與干擾",
+      "保育與管理"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-11:30-11:45-SEB106-O_AB_19_王子元",
+    "day": 2,
+    "time": "11:30-11:45",
+    "room": "SEB106",
+    "track": "動物行為 (AB)",
+    "code": "O_AB_19_王子元",
+    "author": "王子元",
+    "title": "以黑翅晦螢為例： 重新認識臺灣螢火 蟲夜間生活的光環 境需求",
+    "themes": [
+      "其他研究"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-11:30-11:45-SEB202-O_SP_13_陳柔安",
+    "day": 2,
+    "time": "11:30-11:45",
+    "room": "SEB202",
+    "track": "系統分類 (SP)",
+    "code": "O_SP_13_陳柔安",
+    "author": "陳柔安",
+    "title": "以轉錄組檢視體外 受精隱鰓鯢亞目蠑 螈SPF費洛蒙同源 基因的古老分化",
+    "themes": [
+      "演化與分類"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-11:30-11:45-SEB208-O_PE_9_林靜宜",
+    "day": 2,
+    "time": "11:30-11:45",
+    "room": "SEB208",
+    "track": "生理生態 (PE)",
+    "code": "O_PE_9_林靜宜",
+    "author": "林靜宜",
+    "title": "圈養雌性大貓熊個 體化食譜調整前後 之採食量、體重及 糞便狀況變化：飼 養紀錄分析",
+    "themes": [
+      "其他研究"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-11:45-12:00-SEB104-O_PC_20_張容慈",
+    "day": 2,
+    "time": "11:45-12:00",
+    "room": "SEB104",
+    "track": "族群與群聚 (PC)",
+    "code": "O_PC_20_張容慈",
+    "author": "張容慈",
+    "title": "臺灣天然林甲蟎群 聚沿海拔梯度之變 化",
+    "themes": [
+      "其他研究"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-11:45-12:00-SEB105-O_CB_20_柯智仁",
+    "day": 2,
+    "time": "11:45-12:00",
+    "room": "SEB105",
+    "track": "保育生物 (CB)",
+    "code": "O_CB_20_柯智仁",
+    "author": "柯智仁",
+    "title": "從資料公開到互惠 再利用：重新思考 長期生物多樣性監 測資料的流通",
+    "themes": [
+      "生態與棲地"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-11:45-12:00-SEB106-O_AB_20_蔡承恩",
+    "day": 2,
+    "time": "11:45-12:00",
+    "room": "SEB106",
+    "track": "動物行為 (AB)",
+    "code": "O_AB_20_蔡承恩",
+    "author": "蔡承恩",
+    "title": "東方毛腳燕的冬季 降遷與面臨低溫的 行為策略",
+    "themes": [
+      "動物行為"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-11:45-12:00-SEB202-O_SP_14_Lanwei",
+    "day": 2,
+    "time": "11:45-12:00",
+    "room": "SEB202",
+    "track": "系統分類 (SP)",
+    "code": "O_SP_14_Lanwei",
+    "author": "Lanwei",
+    "title": "Yeh Large-scale genetic structure of Chilades pandava and its implications for range expansion history",
+    "themes": [
+      "演化與分類"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-13:00-13:15-SEB104-O_PO_1_C_傅馨瑩",
+    "day": 2,
+    "time": "13:00-13:15",
+    "room": "SEB104",
+    "track": "古生物 (PO)",
+    "code": "O_PO_1_C_傅馨瑩",
+    "author": "傅馨瑩",
+    "title": "來自臺灣南部墾丁地區龍蝦洞的鹿科動物（偶蹄 目，哺乳綱）化石",
+    "themes": [
+      "古生物"
+    ],
+    "source": "Day 2 下午口頭場次"
+  },
+  {
+    "id": "2-13:00-13:15-SEB105-O_PC_21_仲澤剛史",
+    "day": 2,
+    "time": "13:00-13:15",
+    "room": "SEB105",
+    "track": "族群與群聚 (PC)",
+    "code": "O_PC_21_仲澤剛史",
+    "author": "仲澤剛史",
+    "title": "生活史耦合的植食與授粉網絡中湧現的nestedness",
+    "themes": [
+      "其他研究"
+    ],
+    "source": "Day 2 下午口頭場次"
+  },
+  {
+    "id": "2-13:15-13:30-SEB104-O_PO_2_Yueh-Sheng Chung",
+    "day": 2,
+    "time": "13:15-13:30",
+    "room": "SEB104",
+    "track": "古生物 (PO)",
+    "code": "O_PO_2_Yueh-Sheng Chung",
+    "author": "Yueh-Sheng Chung",
+    "title": "Echoes of Ancient Marshes: A well-preserved Pleistocene water buffalo (Bubalus) fossil from southern Taiwan reveals a new chapter for Formosan Bovidae",
+    "themes": [
+      "古生物"
+    ],
+    "source": "Day 2 下午口頭場次"
+  },
+  {
+    "id": "2-13:15-13:30-SEB105-O_PC_22_賴勇志",
+    "day": 2,
+    "time": "13:15-13:30",
+    "room": "SEB105",
+    "track": "族群與群聚 (PC)",
+    "code": "O_PC_22_賴勇志",
+    "author": "賴勇志",
+    "title": "人為干擾農耕環境中斑文鳥對入侵種大黍的選擇性 取食",
+    "themes": [
+      "人為環境與干擾",
+      "動物行為"
+    ],
+    "source": "Day 2 下午口頭場次"
+  },
+  {
+    "id": "2-13:30-13:45-SEB105-O_PC_23_章愛梅",
+    "day": 2,
+    "time": "13:30-13:45",
+    "room": "SEB105",
+    "track": "族群與群聚 (PC)",
+    "code": "O_PC_23_章愛梅",
+    "author": "章愛梅",
+    "title": "AI驅動的野生動物疫苗接種策略：免疫避孕與族群 管理的整合應用",
+    "themes": [
+      "保育與管理",
+      "生態與棲地"
+    ],
+    "source": "Day 2 下午口頭場次"
+  },
+  {
+    "id": "2-13:45-14:00-SEB105-O_PC_24_周文華",
+    "day": 2,
+    "time": "13:45-14:00",
+    "room": "SEB105",
+    "track": "族群與群聚 (PC)",
+    "code": "O_PC_24_周文華",
+    "author": "周文華",
+    "title": "Beyond the turned tables: phylogenomics redraws the biogeography of the Acropora hyacinthus complex in Taiwan",
+    "themes": [
+      "演化與分類"
+    ],
+    "source": "Day 2 下午口頭場次"
+  },
+  {
+    "id": "2-9:00-9:15-SEB104-O_PC_11_蔡添順",
+    "day": 2,
+    "time": "9:00-9:15",
+    "room": "SEB104",
+    "track": "族群與群聚 (PC)",
+    "code": "O_PC_11_蔡添順",
+    "author": "蔡添順",
+    "title": "臺東向陽地區山椒魚 之多尺度微棲地特徵 與利用差異",
+    "themes": [
+      "生態與棲地"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-9:00-9:15-SEB105-O_CB_11_林穆明",
+    "day": 2,
+    "time": "9:00-9:15",
+    "room": "SEB105",
+    "track": "保育生物 (CB)",
+    "code": "O_CB_11_林穆明",
+    "author": "林穆明",
+    "title": "草鴞（Tyto longimembris pithecops）繁殖期間微 棲地需求的收斂：從日 棲點動態探討高品質棲 地特徵",
+    "themes": [
+      "動物行為",
+      "生態與棲地"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-9:00-9:15-SEB106-O_AB_11_C_卓岑擇",
+    "day": 2,
+    "time": "9:00-9:15",
+    "room": "SEB106",
+    "track": "動物行為 (AB)",
+    "code": "O_AB_11_C_卓岑擇",
+    "author": "卓岑擇",
+    "title": "草上跳躍大師：草蜥 屬的形態差異與跳躍 生物力學",
+    "themes": [
+      "其他研究"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-9:00-9:15-SEB202-O_AB_21_謝季恩",
+    "day": 2,
+    "time": "9:00-9:15",
+    "room": "SEB202",
+    "track": "動物行為 (AB)",
+    "code": "O_AB_21_謝季恩",
+    "author": "謝季恩",
+    "title": "林鵰(Ictinaetus malaiensis)活動範圍 與棲地利用",
+    "themes": [
+      "動物行為",
+      "生態與棲地"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-9:00-9:15-SEB208-O_PE_1_C_盧沁玫",
+    "day": 2,
+    "time": "9:00-9:15",
+    "room": "SEB208",
+    "track": "生理生態 (PE)",
+    "code": "O_PE_1_C_盧沁玫",
+    "author": "盧沁玫",
+    "title": "取食行為與腸道共生 菌：以營養卵為食的 疣胸琉璃蟻腸道菌群 的組成、傳遞及功能",
+    "themes": [
+      "動物行為",
+      "生理與生態生理"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-9:15-9:30-SEB104-O_PC_12_潘慧德",
+    "day": 2,
+    "time": "9:15-9:30",
+    "room": "SEB104",
+    "track": "族群與群聚 (PC)",
+    "code": "O_PC_12_潘慧德",
+    "author": "潘慧德",
+    "title": "雲林沿海中華白海豚 長期社會群集結構分 析",
+    "themes": [
+      "動物行為",
+      "生態與棲地"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-9:15-9:30-SEB105-O_CB_12_林圻鴻",
+    "day": 2,
+    "time": "9:15-9:30",
+    "room": "SEB105",
+    "track": "保育生物 (CB)",
+    "code": "O_CB_12_林圻鴻",
+    "author": "林圻鴻",
+    "title": "從工程個案監測到適應 性管理：以臺中港周邊 海域為例探討臺灣白海 豚保育之角色與責任",
+    "themes": [
+      "人為環境與干擾",
+      "保育與管理"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-9:15-9:30-SEB106-O_AB_12_C_李任富",
+    "day": 2,
+    "time": "9:15-9:30",
+    "room": "SEB106",
+    "track": "動物行為 (AB)",
+    "code": "O_AB_12_C_李任富",
+    "author": "李任富",
+    "title": "補充鈣質來降低台灣 水鹿啃食樹皮的行 為:營養假說測試",
+    "themes": [
+      "生理與生態生理"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-9:15-9:30-SEB202-O_AB_22_楊淳凱",
+    "day": 2,
+    "time": "9:15-9:30",
+    "room": "SEB202",
+    "track": "動物行為 (AB)",
+    "code": "O_AB_22_楊淳凱",
+    "author": "楊淳凱",
+    "title": "透過9年捉放法調查 了解亞熱帶蛇類移動 範圍",
+    "themes": [
+      "其他研究"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-9:15-9:30-SEB208-O_PE_2_C_朱立安",
+    "day": 2,
+    "time": "9:15-9:30",
+    "room": "SEB208",
+    "track": "生理生態 (PE)",
+    "code": "O_PE_2_C_朱立安",
+    "author": "朱立安",
+    "title": "中華白海豚體色轉變 機制",
+    "themes": [
+      "生理與生態生理"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-9:30-9:45-SEB104-O_PC_13_李青育",
+    "day": 2,
+    "time": "9:30-9:45",
+    "room": "SEB104",
+    "track": "族群與群聚 (PC)",
+    "code": "O_PC_13_李青育",
+    "author": "李青育",
+    "title": "台灣西北部離岸風場 鯨豚時空格局及其與 海洋環境因子之調控 關係",
+    "themes": [
+      "生態與棲地"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-9:30-9:45-SEB105-O_CB_13_許君咏",
+    "day": 2,
+    "time": "9:30-9:45",
+    "room": "SEB105",
+    "track": "保育生物 (CB)",
+    "code": "O_CB_13_許君咏",
+    "author": "許君咏",
+    "title": "運用自動照相機監測與 佔據模型評估臺灣低海 拔潛在功能性連結度： 以臺灣山羌為例",
+    "themes": [
+      "保育與管理"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-9:30-9:45-SEB106-O_AB_13_C_黃柏維",
+    "day": 2,
+    "time": "9:30-9:45",
+    "room": "SEB106",
+    "track": "動物行為 (AB)",
+    "code": "O_AB_13_C_黃柏維",
+    "author": "黃柏維",
+    "title": "運輸容器大小對玉米 蛇（Pantherophis guttatus）行為反應 與動物福利之影響",
+    "themes": [
+      "動物行為"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-9:30-9:45-SEB202-O_AB_23_鍾禮謙",
+    "day": 2,
+    "time": "9:30-9:45",
+    "room": "SEB202",
+    "track": "動物行為 (AB)",
+    "code": "O_AB_23_鍾禮謙",
+    "author": "鍾禮謙",
+    "title": "棲架上常見鳥類的行 為與競爭關係",
+    "themes": [
+      "其他研究"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-9:30-9:45-SEB208-O_PE_3_C_張郁忻",
+    "day": 2,
+    "time": "9:30-9:45",
+    "room": "SEB208",
+    "track": "生理生態 (PE)",
+    "code": "O_PE_3_C_張郁忻",
+    "author": "張郁忻",
+    "title": "以形態與骨骼鑑年法 探討島嶼化翠斑草蜥 的年齡結構與生長模 式",
+    "themes": [
+      "生理與生態生理"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-9:45-10:00-SEB104-O_PC_14_陳高榜",
+    "day": 2,
+    "time": "9:45-10:00",
+    "room": "SEB104",
+    "track": "族群與群聚 (PC)",
+    "code": "O_PC_14_陳高榜",
+    "author": "陳高榜",
+    "title": "花蓮海域抹香鯨跨年 度重複共同目擊關係 之初探",
+    "themes": [
+      "其他研究"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-9:45-10:00-SEB105-O_CB_14_洪昆瑨",
+    "day": 2,
+    "time": "9:45-10:00",
+    "room": "SEB105",
+    "track": "保育生物 (CB)",
+    "code": "O_CB_14_洪昆瑨",
+    "author": "洪昆瑨",
+    "title": "招潮蟹幼體在台灣西 海岸高度複雜水動力 空間下的擴散模式",
+    "themes": [
+      "其他研究"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-9:45-10:00-SEB106-O_AB_14_C_呂芷儀",
+    "day": 2,
+    "time": "9:45-10:00",
+    "room": "SEB106",
+    "track": "動物行為 (AB)",
+    "code": "O_AB_14_C_呂芷儀",
+    "author": "呂芷儀",
+    "title": "影響赤腹鷹 (Tachyspiza soloensis) 秋季跨海遷徙時路徑 選擇的環境因子",
+    "themes": [
+      "生態與棲地"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-9:45-10:00-SEB202-O_AB_24_黃易凡",
+    "day": 2,
+    "time": "9:45-10:00",
+    "room": "SEB202",
+    "track": "動物行為 (AB)",
+    "code": "O_AB_24_黃易凡",
+    "author": "黃易凡",
+    "title": "大赤鼯鼠 (Petaurista grandis) 於都市環境 之共巢育幼行為個案 分析",
+    "themes": [
+      "人為環境與干擾",
+      "動物行為"
+    ],
+    "source": "一般平行口頭場次"
+  },
+  {
+    "id": "2-9:45-10:00-SEB208-O_PE_4_C_黃婉琦",
+    "day": 2,
+    "time": "9:45-10:00",
+    "room": "SEB208",
+    "track": "生理生態 (PE)",
+    "code": "O_PE_4_C_黃婉琦",
+    "author": "黃婉琦",
+    "title": "以非侵入性緊迫評估 方法探討臺灣穿山甲 收容期間環境及醫療 處置與其緊迫反應之 關聯",
+    "themes": [
+      "生理與生態生理"
+    ],
+    "source": "一般平行口頭場次"
+  }
+]
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#173c35">
+<title>動物行為研討會｜議程查詢</title>
+<style>
+:root{--ink:#172c28;--muted:#687873;--line:#e3eae6;--paper:#f5f8f6;--green:#173c35;--mint:#e4f1eb;--gold:#c58a3a;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC",sans-serif}
+header{background:var(--green);color:white;padding:28px max(20px,calc((100vw - 1120px)/2)) 24px}
+.kicker{font-size:12px;letter-spacing:.16em;opacity:.75}h1{font-size:clamp(25px,4vw,38px);margin:8px 0 6px}.sub{opacity:.8;font-size:14px}
+main{max-width:1120px;margin:0 auto;padding:22px 18px 56px}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}.stat{background:white;border:1px solid var(--line);border-radius:14px;padding:12px 16px;min-width:120px}.stat b{display:block;font-size:22px}.stat span{font-size:12px;color:var(--muted)}
+.tabs{display:flex;gap:8px;margin:18px 0;flex-wrap:wrap}.tab{border:1px solid var(--line);background:white;color:var(--ink);border-radius:999px;padding:10px 16px;cursor:pointer;font-weight:650}.tab.active{background:var(--green);border-color:var(--green);color:white}
+.controls{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:10px;background:white;padding:14px;border:1px solid var(--line);border-radius:16px;margin-bottom:14px}
+input,select{width:100%;padding:12px 13px;border:1px solid #d9e2dd;border-radius:10px;background:white;color:var(--ink);font:inherit;min-width:0}
+.pills{display:flex;gap:7px;flex-wrap:wrap;margin:14px 0 18px}.pill{font-size:12px;padding:7px 11px;border:1px solid var(--line);border-radius:99px;background:white;cursor:pointer}.pill.active{background:var(--mint);border-color:#9bc2ad;color:#174c3c}
+.results-head{display:flex;justify-content:space-between;align-items:center;margin:16px 2px 10px;gap:10px}.results-head strong{font-size:15px}.hint{font-size:12px;color:var(--muted)}
+.list{display:grid;gap:10px}.card{background:white;border:1px solid var(--line);border-radius:15px;padding:15px 16px;display:grid;grid-template-columns:112px 1fr auto;gap:14px;align-items:start}
+.when{font-variant-numeric:tabular-nums;font-weight:750;color:var(--green);font-size:15px}.when small{display:block;font-size:11px;color:var(--muted);font-weight:500;margin-top:5px}
+.title{font-weight:750;line-height:1.55;font-size:16px}.meta{font-size:12px;color:var(--muted);margin-top:7px;line-height:1.6}.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:9px}.tag{font-size:11px;background:#f0f4f1;color:#53665e;padding:4px 8px;border-radius:6px}
+.save{border:1px solid #d9e2dd;background:white;border-radius:10px;padding:8px 10px;cursor:pointer;color:var(--green);white-space:nowrap}.save.saved{background:var(--mint);border-color:#9bc2ad}
+.schedule-day{margin:20px 0 28px}.schedule-day h2{font-size:19px;margin:0 0 12px;color:var(--green)}.schedule-grid{display:grid;gap:9px}.time-slot{display:grid;grid-template-columns:125px 1fr;gap:12px;align-items:start}.slot-time{position:sticky;top:8px;background:#e8f0eb;color:var(--green);border-radius:10px;padding:12px;font-weight:750;font-size:13px;font-variant-numeric:tabular-nums}.slot-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:9px}.slot-card{background:white;border:1px solid var(--line);border-left:4px solid #6b9b83;border-radius:12px;padding:12px}.slot-card .slot-room{font-size:11px;color:#47695a;font-weight:750;margin-bottom:6px}.slot-card .slot-title{font-weight:700;font-size:14px;line-height:1.5}.slot-card .slot-meta{font-size:11px;color:var(--muted);margin-top:6px;line-height:1.5}.slot-card button{margin-top:9px;border:1px solid #d9e2dd;background:white;border-radius:8px;padding:6px 9px;color:var(--green);cursor:pointer}.schedule-note{font-size:12px;color:var(--muted);margin:0 0 14px}.empty{background:white;border:1px dashed #cbd8d1;padding:35px;text-align:center;border-radius:15px;color:var(--muted)}
+footer{margin-top:28px;color:var(--muted);font-size:12px;line-height:1.7}
+@media(max-width:700px){.time-slot{grid-template-columns:1fr;gap:6px}.slot-time{position:static;padding:8px 10px}.slot-cards{grid-template-columns:1fr}.controls{grid-template-columns:1fr}.card{grid-template-columns:1fr auto;gap:7px}.when{grid-column:1/-1;display:flex;gap:10px;align-items:baseline}.when small{display:inline;margin:0}.title{font-size:15px}.save{grid-column:2;grid-row:2}.meta{padding-right:4px}.stats{display:grid;grid-template-columns:repeat(3,1fr)}.stat{min-width:0;padding:10px}.stat b{font-size:19px}}
+</style>
+</head>
+<body>
+<header><div class="kicker">ANIMAL BEHAVIOR SYMPOSIUM</div><h1>動物行為研討會</h1><div class="sub">口頭議程查詢・研究主題分類・個人聆聽清單</div></header>
+<main>
+<section class="stats">
+ <div class="stat"><b id="totalCount">—</b><span>口頭場次</span></div>
+ <div class="stat"><b id="savedCount">0</b><span>我的收藏</span></div>
+ <div class="stat"><b>2 天</b><span>研討會日程</span></div>
+</section>
+<nav class="tabs">
+ <button class="tab active" data-view="all">完整議程</button>
+ <button class="tab" data-view="saved">★ 我的聆聽清單</button>
+ <button class="tab" data-view="schedule">▦ 我的課表</button>
+</nav>
+<section class="controls">
+ <input id="search" type="search" placeholder="搜尋題目、發表者、代碼或關鍵字…">
+ <select id="day"><option value="">所有日期</option><option value="1">Day 1｜01/11</option><option value="2">Day 2｜01/12</option></select>
+ <select id="track"><option value="">所有原始場次分類</option></select>
+</section>
+<div class="pills" id="themePills"></div>
+<div class="results-head"><strong id="resultTitle">完整口頭議程</strong><span class="hint" id="resultCount"></span></div>
+<section class="list" id="list"></section>
+<footer>
+資料來源：使用者提供之《口頭場次表_1228.pdf》。研究主題標籤依題目關鍵字初步整理，僅供查找參考；原始場次分類及時間、教室以主辦單位正式議程為準。<br>
+收藏只儲存在目前瀏覽器（localStorage），不需註冊；清除瀏覽器網站資料或更換裝置可能使收藏消失。
+</footer>
+</main>
+<script>
+let agenda=[];
+let view="all", activeTheme="";
+const KEY="animalSymposiumFavorites_v1";
+let favorites=new Set(JSON.parse(localStorage.getItem(KEY)||"[]"));
+const $=id=>document.getElementById(id);
+const tracks=[...new Set([])];
+const themes=["動物行為","生態與棲地","保育與管理","生理與生態生理","演化與分類","氣候變遷","古生物","人為環境與干擾","其他研究"];
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function save(){localStorage.setItem(KEY,JSON.stringify([...favorites]));}
+function timeSort(t){return t.split("-")[0]}
+function render(){
+ const scheduleMode=view==="schedule";
+ document.querySelector(".controls").style.display=scheduleMode?"none":"grid";
+ $("themePills").style.display=scheduleMode?"none":"flex";
+ if(scheduleMode){renderSchedule();return;}
+ const q=$("search").value.trim().toLowerCase(), day=$("day").value, track=$("track").value;
+ let rows=agenda.filter(s=>{
+  if(view==="saved"&&!favorites.has(s.id))return false;
+  if(day&&String(s.day)!==day)return false;
+  if(track&&s.track!==track)return false;
+  if(activeTheme&&!s.themes.includes(activeTheme))return false;
+  const hay=[s.title,s.author,s.code,s.track,s.room,...s.themes].join(" ").toLowerCase();
+  return !q||hay.includes(q);
+ });
+ rows.sort((a,b)=>a.day-b.day||timeSort(a.time).localeCompare(timeSort(b.time))||a.room.localeCompare(b.room));
+ $("totalCount").textContent=agenda.length;
+ $("savedCount").textContent=favorites.size;
+ $("resultTitle").textContent=view==="saved"?"我的聆聽清單":"完整口頭議程";
+ $("resultCount").textContent=`顯示 ${rows.length} 場`;
+ $("list").innerHTML=rows.length?rows.map(s=>`
+ <article class="card">
+  <div class="when">Day ${s.day}・${s.time}<small>${s.day===1?"01/11":"01/12"}</small></div>
+  <div><div class="title">${esc(s.title)}</div>
+   <div class="meta">${s.code?esc(s.code)+"　·　":""}${s.author?"發表者："+esc(s.author)+"　·　":""}${esc(s.track)}　·　${esc(s.room)}</div>
+   <div class="tags">${s.themes.map(t=>`<span class="tag">${esc(t)}</span>`).join("")}<span class="tag">${esc(s.source)}</span></div>
+  </div>
+  <button class="save ${favorites.has(s.id)?"saved":""}" data-id="${esc(s.id)}">${favorites.has(s.id)?"★ 已收藏":"☆ 收藏"}</button>
+ </article>`).join(""):`<div class="empty">${view==="saved"?"目前還沒有收藏場次。到「完整議程」按下 ☆ 收藏，就會整理在這裡。":"找不到符合條件的場次，試試其他關鍵字或篩選條件。"}</div>`;
+ document.querySelectorAll(".save").forEach(b=>b.addEventListener("click",()=>{
+  const id=b.dataset.id; favorites.has(id)?favorites.delete(id):favorites.add(id);save();render();
+ }));
+}
+function renderSchedule(){
+ const saved=agenda.filter(s=>favorites.has(s.id)).sort((a,b)=>a.day-b.day||a.time.localeCompare(b.time)||a.room.localeCompare(b.room));
+ $("totalCount").textContent=agenda.length; $("savedCount").textContent=favorites.size;
+ $("resultTitle").textContent="我的課表"; $("resultCount").textContent=`已收藏 ${saved.length} 場`;
+ if(!saved.length){$("list").innerHTML='<div class="empty">目前還沒有收藏場次。先到「完整議程」收藏想聽的發表，這裡就會自動排成課表。</div>';return;}
+ const days=[1,2].filter(d=>saved.some(s=>Number(s.day)===d));
+ $("list").innerHTML='<p class="schedule-note">依照場次開始時間排列；同一時段的不同教室會並列顯示，方便你比較與安排。時間及教室請以主辦單位正式議程為準。</p>'+days.map(day=>{
+  const dayRows=saved.filter(s=>Number(s.day)===day); const times=[...new Set(dayRows.map(s=>s.time))].sort();
+  return `<section class="schedule-day"><h2>Day ${day}｜${day===1?'01/11':'01/12'}</h2><div class="schedule-grid">${times.map(time=>{
+   const group=dayRows.filter(s=>s.time===time);
+   return `<div class="time-slot"><div class="slot-time">${esc(time)}</div><div class="slot-cards">${group.map(s=>`<article class="slot-card"><div class="slot-room">${esc(s.room)}${s.track?' · '+esc(s.track):''}</div><div class="slot-title">${esc(s.title)}</div><div class="slot-meta">${s.author?'發表者：'+esc(s.author)+'<br>':''}${s.code?esc(s.code):''}</div><button data-remove="${esc(s.id)}">★ 取消收藏</button></article>`).join('')}</div></div>`;
+  }).join('')}</div></section>`;
+ }).join('');
+ document.querySelectorAll('[data-remove]').forEach(b=>b.addEventListener('click',()=>{favorites.delete(b.dataset.remove);save();render();}));
+}
+function init(){
+ const trackList=[...new Set(agenda.map(s=>s.track))].sort((a,b)=>a.localeCompare(b,"zh-Hant"));
+ $("track").innerHTML='<option value="">所有原始場次分類</option>'+trackList.map(t=>`<option value="${esc(t)}">${esc(t)}</option>`).join("");
+ $("themePills").innerHTML=`<button class="pill active" data-theme="">全部研究主題</button>`+themes.map(t=>`<button class="pill" data-theme="${t}">${t}</button>`).join("");
+ document.querySelectorAll(".pill").forEach(b=>b.addEventListener("click",()=>{activeTheme=b.dataset.theme;document.querySelectorAll(".pill").forEach(x=>x.classList.toggle("active",x===b));render();}));
+ document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>{view=b.dataset.view;document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("active",x===b));render();}));
+ ["search","day","track"].forEach(id=>$(id).addEventListener(id==="search"?"input":"change",render));
+ render();
+}
+fetch("./agenda.json").then(r=>r.json()).then(data=>{agenda=data;init();}).catch(()=>{$("list").innerHTML='<div class="empty">讀取議程資料失敗。請確認 index.html 與 agenda.json 放在同一個資料夾，並透過網站伺服器或 GitHub Pages 開啟。</div>';});
+</script>
+</body></html>
+# 動物行為研討會議程網站
+
+## 檔案
+- `index.html`：網站介面與功能
+- `agenda.json`：從主辦單位提供的《口頭場次表_1228.pdf》整理出的議程資料
+
+## 本機預覽（Mac）
+1. 安裝 Visual Studio Code：https://code.visualstudio.com/
+2. 將本資料夾解壓縮後，在 VS Code 選「File > Open Folder」開啟。
+3. 安裝 VS Code 擴充套件「Live Server」。
+4. 在 `index.html` 按右鍵，選「Open with Live Server」。
+5. 瀏覽器會開啟網站。修改檔案後可重新整理查看。
+
+也可以在終端機切換到此資料夾，執行：
+`python3 -m http.server 8000`
+再用瀏覽器開啟 `http://localhost:8000`。
+
+## 發布成公開網址（GitHub Pages）
+1. 到 https://github.com/ 建立免費帳號並登入。
+2. 建立一個新的 Repository，例如 `animal-symposium-agenda`，設為 Public。
+3. 將本資料夾內的 `index.html` 和 `agenda.json` 上傳到 Repository 根目錄。
+4. 開啟 Repository 的 Settings > Pages。
+5. 在 Build and deployment 選擇 `Deploy from a branch`，Branch 選 `main`、資料夾選 `/ (root)`，按 Save。
+6. 等待部署完成，GitHub Pages 會提供公開網址。
+
+## 收藏說明
+收藏使用瀏覽器 localStorage，免註冊且每位參加者各自保存。收藏不會上傳到網站管理者，也不會自動跨裝置同步。
+若未來需要帳號登入與跨裝置同步，需另接雲端資料庫。
+
+## 資料注意事項
+本版從議程 PDF 的表格擷取口頭報告題目、發表者、日期、時段、教室與原始場次分類。自動主題標籤依題目關鍵字初步歸類，建議上線前抽查並修正；正式時間及場地以主辦單位公告為準。
